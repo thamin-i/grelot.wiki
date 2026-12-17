@@ -1,0 +1,52 @@
+Start with a terminal in your own i3 session. Run the following commands without `sudo`. Keep the output local until you have checked it for identifying details.
+
+```sh
+command -v grelot
+command -v grelotctl
+grelot --version
+grelotctl --version
+printf 'Session %s   Display %s\n' "$XDG_SESSION_TYPE" "$DISPLAY"
+grelotctl status
+```
+
+## I cannot install the packages
+
+| Symptom | First check | Fix |
+| --- | --- | --- |
+| Missing file or no checksum lines | `pwd` and `ls` | Open the terminal in the download folder. Use `SHA256SUMS.downloads` and the original filenames. |
+| A checksum fails | Compare the system suffix and version | Stop. Get a fresh, matching pair and manifest from [the release](https://github.com/thamin-i/grelot/releases/tag/v1.0.0-rc.4). |
+| Wrong architecture | `dpkg --print-architecture` | The published builds require `amd64`. |
+| Unmet dependencies | `cat /etc/os-release` | Use both files from the correct row of the [package guide](https://github.com/thamin-i/grelot/wiki/Install-the-packages). Check the configured repositories and refresh indexes with `sudo apt update`. |
+| Missing examples | `ls /usr/share/doc/grelot/examples` | Some installations skip docs. [Extract the examples from the daemon package](https://github.com/thamin-i/grelot/blob/main/support/installation.md#find-the-examples). |
+
+## Nothing appears
+
+1. **Check the provider.** If status succeeds, Grelot owns its control service. If it returns exit code 3, [check for another provider](https://github.com/thamin-i/grelot/wiki/Start-Grelot-in-i3#check-for-another-provider) and start Grelot. A notification ID can come from Dunst too.
+2. **Check the session.** A blank `DISPLAY` or a bus connection failure often means the terminal is outside the desktop session. Return to i3. The daemon requires X11 and a session bus.
+3. **Check visibility.** Leave fullscreen, unlock the session and check the other monitor. Look at `Locked`, `Waiting` and `Retained`, then run `grelotctl pending`.
+4. **Watch startup.** If no daemon is running and both names are free, run `/usr/bin/grelot` in one terminal and the test below in a second. Read the first terminal for diagnostics. Stop that foreground copy with Ctrl+C before starting another.
+
+```sh
+grelotctl send "Test" "A local notification"
+```
+
+If Grelot exits with `name_conflict` or `names_unavailable`, look for duplicate i3 startup lines, a user service or a competing D-Bus activation file. Keep one startup method. A development CLI and packaged daemon also use different control names. Match the executables.
+
+## It appears, but something is wrong
+
+| Symptom | What to try |
+| --- | --- |
+| Keyboard panel says “No eligible target” | Send a new message and focus it immediately. With multiple outputs, try an explicit `--id` or [change the targeting policy](https://github.com/thamin-i/grelot/wiki/Command-line). |
+| A notification never leaves | Critical alerts and requests with timeout zero can stay. Move the pointer away and leave the keyboard panel. |
+| The message appears on another screen | Check `xrandr --listmonitors`, the output policy and sender coordinates. Send a fresh notification after changing routing. |
+| No sound | Check [sound mode and the sender’s request](https://github.com/thamin-i/grelot/wiki/Nightfall-and-sound). The default mode can be silent. Check application mute, the output device and the PulseAudio-compatible server. |
+| A config edit has no effect | Run `grelotctl config validate`, then `grelotctl reload`. Check the reported file, restart flag and [when the setting applies](https://github.com/thamin-i/grelot/wiki/Configuration). |
+| Validation exits with 8 | A missing file, unknown key, duplicate table or invalid value fails validation. RC4 packages reject the four source-only sound keys. |
+| A source build fails | Run `rustc --version` and `dpkg-checkbuilddeps` in the checkout. Check the [build dependencies](https://github.com/thamin-i/grelot/wiki/Build-from-source). |
+| A control command exits with 9 | The daemon may already have acted. Check state before trying again. |
+
+## Ask for help
+
+[Open an issue](https://github.com/thamin-i/grelot/issues/new) with the distribution, architecture, i3 version, install method, Grelot version and a small reproduction using invented messages. Include expected and actual behavior, the exit code and relevant diagnostics. Mention the number of displays and fullscreen state for routing issues.
+
+Remove private message text, account names, local paths, lock tokens and sensitive screen contents. A minimal configuration that still reproduces the problem is usually more useful than a complete desktop configuration.
