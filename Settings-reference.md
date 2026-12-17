@@ -1,4 +1,4 @@
-[Find your config file](https://github.com/thamin-i/grelot/wiki/Configuration) · [RC4 defaults](https://github.com/thamin-i/grelot/blob/v1.0.0-rc.4/tests/fixtures/defaults.toml) · [Current defaults](https://github.com/thamin-i/grelot/blob/main/tests/fixtures/defaults.toml) · [Schema](https://github.com/thamin-i/grelot/blob/main/crates/grelot-config/src/model.rs)
+[Find your config file](https://github.com/thamin-i/grelot/wiki/Configuration) · [RC5 defaults](https://github.com/thamin-i/grelot/blob/v1.0.0-rc.5/tests/fixtures/defaults.toml) · [Current defaults](https://github.com/thamin-i/grelot/blob/main/tests/fixtures/defaults.toml) · [Schema](https://github.com/thamin-i/grelot/blob/main/crates/grelot-config/src/model.rs)
 
 Use one TOML table per heading. Strings need quotes. Counts and durations are integers. Dimensions are pixels unless noted. `_ms` means milliseconds. Listed defaults apply when a setting is omitted. See [reload timing](https://github.com/thamin-i/grelot/wiki/Configuration#when-does-a-change-take-effect) before testing.
 
@@ -96,10 +96,10 @@ For reduced motion set `animation.enabled = false` and `progress.animate = false
 | `on_replace` | `"changed"` | `never`, `always`, `changed`, `cooldown` |
 | `cooldown_ms` | `2000` | Positive interval for cooldown |
 | `low`, `normal`, `critical` | `""`, `"message-new-instant"`, `"dialog-warning"` | Sound-theme event names, empty to omit |
-| `prefer` | `"sender"` | **Source build** · `sender` or `configured` |
-| `low_file`, `normal_file`, `critical_file` | `""` each | **Source build** · Local paths used in urgency mode |
+| `prefer` | `"sender"` | `sender` or `configured` in urgency mode. Choose `configured` to try the local file first. |
+| `low_file`, `normal_file`, `critical_file` | `""` each | Local paths used in urgency mode, absolute or relative to `config.toml` |
 
-See [Nightfall and sound](https://github.com/thamin-i/grelot/wiki/Nightfall-and-sound) for file requirements, priority and replacement behavior. The two rows marked **Source build** are absent from packaged RC4.
+See [Nightfall and sound](https://github.com/thamin-i/grelot/wiki/Nightfall-and-sound) for file requirements, priority and replacement behavior. The RC5 packages include all of these settings.
 
 ## Pending
 

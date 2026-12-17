@@ -19,7 +19,7 @@ dpkg-checkbuilddeps
 git rev-parse --short HEAD
 ```
 
-The default branch includes changes since the last release. For the published source revision, start from a clean clone and run `git switch --detach v1.0.0-rc.4` before building. Use a branch for edits.
+The default branch tracks ongoing development. For the published source revision, start from a clean clone and run `git switch --detach v1.0.0-rc.5` before building. Use a branch for edits.
 
 ## Development build
 
@@ -64,14 +64,14 @@ Only the installation needs elevated privileges. The build directory also contai
 
 If APT reports that the **same version is already installed**, compare the sources first. To replace it intentionally, enter the newly printed package directory and install that exact pair with `sudo apt install --reinstall` and both local `./…deb` paths. Keep a copy of the previous pair for rollback. Restart the running daemon and [check delivery](https://github.com/thamin-i/grelot/wiki/Start-Grelot-in-i3).
 
-## Build offline from RC4
+## Build offline from RC5
 
-Download the [vendored RC4 archive](https://github.com/thamin-i/grelot/releases/download/v1.0.0-rc.4/grelot-1.0.0-rc.4.tar.gz) and [download manifest](https://github.com/thamin-i/grelot/releases/download/v1.0.0-rc.4/SHA256SUMS.downloads). GitHub’s automatically generated source archives omit the vendor directory. Transfer the verified archive to a clean build directory on the prepared target.
+Download the [vendored RC5 archive](https://github.com/thamin-i/grelot/releases/download/v1.0.0-rc.5/grelot-1.0.0-rc.5.tar.gz) and [download manifest](https://github.com/thamin-i/grelot/releases/download/v1.0.0-rc.5/SHA256SUMS.downloads). GitHub’s automatically generated source archives omit the vendor directory. Transfer the verified archive to a clean build directory on the prepared target.
 
 ```sh
-grep -F '  grelot-1.0.0-rc.4.tar.gz' SHA256SUMS.downloads | sha256sum -c - &&
-tar -xzf grelot-1.0.0-rc.4.tar.gz &&
-cd grelot-1.0.0-rc.4 &&
+grep -F '  grelot-1.0.0-rc.5.tar.gz' SHA256SUMS.downloads | sha256sum -c - &&
+tar -xzf grelot-1.0.0-rc.5.tar.gz &&
+cd grelot-1.0.0-rc.5 &&
 dpkg-checkbuilddeps &&
 dpkg-buildpackage --build=binary -us -uc
 ```

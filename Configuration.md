@@ -18,7 +18,7 @@ printf 'Edit %s\n' "$file"
 grelotctl config validate
 ```
 
-This creates a small file only if none exists. For a full example use the `defaults.toml` shipped in `/usr/share/doc/grelot/examples/`, or read the [RC4 sample](https://github.com/thamin-i/grelot/blob/v1.0.0-rc.4/tests/fixtures/defaults.toml) and the [main sample](https://github.com/thamin-i/grelot/blob/main/tests/fixtures/defaults.toml) side by side.
+This creates a small file only if none exists. For a full example use the `defaults.toml` shipped in `/usr/share/doc/grelot/examples/`, or read the [RC5 sample](https://github.com/thamin-i/grelot/blob/v1.0.0-rc.5/tests/fixtures/defaults.toml) for the packaged version. For a development checkout, compare the [main sample](https://github.com/thamin-i/grelot/blob/main/tests/fixtures/defaults.toml).
 
 ## Make your first edit
 

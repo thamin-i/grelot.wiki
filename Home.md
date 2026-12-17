@@ -26,6 +26,6 @@ Grelot puts notifications on your **i3 desktop running X11**. Reply to a message
 
 ## Which instructions match my version?
 
-The package walkthrough uses [1.0.0-rc.4](https://github.com/thamin-i/grelot/releases/tag/v1.0.0-rc.4), a **pre-release**. Pages mark features added on [`main`](https://github.com/thamin-i/grelot) since that tag. In particular, choosing a sound **file** for each urgency requires a newer source build. An RC4 package can use the illustrated theme colors and sound-theme events.
+The guides use [1.0.0-rc.5](https://github.com/thamin-i/grelot/releases/tag/v1.0.0-rc.5), a **pre-release**. Both package pairs support a different sound file for each urgency. [Try the three Nightfall chimes](https://github.com/thamin-i/grelot/wiki/Nightfall-and-sound) or keep the default behavior and let applications choose their sounds.
 
-Both builds can report `1.0.0-rc.4`. When asking for help, include how you installed Grelot. For a checkout, include `git rev-parse --short HEAD` too.
+**Already on RC4?** [Upgrade both packages and restart Grelot](https://github.com/thamin-i/grelot/wiki/Updates-and-removal#upgrade) before enabling the new settings.

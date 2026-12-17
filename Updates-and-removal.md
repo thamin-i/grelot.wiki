@@ -3,7 +3,7 @@
 ## Upgrade
 
 1. Check the [release notes](https://github.com/thamin-i/grelot/releases) for your version. Download both files for your system and verify them against that release’s checksum manifest.
-2. Install both verified packages in one APT operation. See the [RC4 example](https://github.com/thamin-i/grelot/wiki/Install-the-packages) for the pattern.
+2. Install both verified packages in one APT operation. See the [RC5 example](https://github.com/thamin-i/grelot/wiki/Install-the-packages) for the pattern.
 3. If you have a configuration file, run `grelotctl config validate` with the new CLI.
 4. Save your work and log out of i3, then log back in. With activation, send a notification to start the new daemon. Replacing the binary on disk leaves the running process on the previous build until it restarts.
 
@@ -15,11 +15,13 @@ grelotctl status
 grelotctl send "Upgrade check" "The new build is running."
 ```
 
+**Moving from RC4 to RC5?** Your current settings still work. Sender mode remains the default. After restarting, [try the Nightfall chimes or choose your own files](https://github.com/thamin-i/grelot/wiki/Nightfall-and-sound#use-your-own-clips). Keep a copy of the RC4 configuration for rollback.
+
 For a source build with the same package version as an installed release, review the [reinstall instructions](https://github.com/thamin-i/grelot/wiki/Build-from-source). Record the commit you built.
 
 ## Roll back to an earlier pair
 
-Stop Grelot cleanly using the mechanism that started it. Disable automatic startup temporarily if it would relaunch the daemon. Restore the configuration supported by the older version. For RC4, remove `prefer`, `low_file`, `normal_file` and `critical_file` from `[sound]`.
+Stop Grelot cleanly using the mechanism that started it. Disable automatic startup temporarily if it would relaunch the daemon. Restore the configuration supported by the older version. For [RC4](https://github.com/thamin-i/grelot/releases/tag/v1.0.0-rc.4), remove `prefer`, `low_file`, `normal_file` and `critical_file` from `[sound]`.
 
 Verify the older pair. Run `sudo apt install --allow-downgrades` with the two exact local paths, each beginning with `./`. Review the proposed changes. Validate your configuration, restore your chosen startup method and repeat the checks above.
 
