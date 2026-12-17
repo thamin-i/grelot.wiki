@@ -21,6 +21,12 @@
 - [Command line](https://github.com/thamin-i/grelot/wiki/Command-line)
 - [D-Bus integration](https://github.com/thamin-i/grelot/wiki/D-Bus-integration)
 
+**Community**
+
+- [Ask a question](https://github.com/thamin-i/grelot/discussions/categories/q-a)
+- [Discussions](https://github.com/thamin-i/grelot/discussions)
+- [Roadmap](https://github.com/thamin-i/grelot/wiki/Roadmap)
+
 **Develop**
 
 - [Build from source](https://github.com/thamin-i/grelot/wiki/Build-from-source)

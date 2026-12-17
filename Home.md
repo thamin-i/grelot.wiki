@@ -23,6 +23,7 @@ Grelot puts notifications on your **i3 desktop running X11**. Reply to a message
 - **At your desk** · [Mouse and keyboard](https://github.com/thamin-i/grelot/wiki/Everyday-use) · [Pending and privacy](https://github.com/thamin-i/grelot/wiki/Pending-and-privacy) · [Monitors, fullscreen and locking](https://github.com/thamin-i/grelot/wiki/Monitors-and-locking)
 - **Fine tuning** · [All settings and defaults](https://github.com/thamin-i/grelot/wiki/Settings-reference) · [Command line and JSON](https://github.com/thamin-i/grelot/wiki/Command-line) · [Optional D-Bus startup](https://github.com/thamin-i/grelot/wiki/Start-Grelot-in-i3#start-on-demand)
 - **Development** · [Architecture](https://github.com/thamin-i/grelot/wiki/Architecture) · [Tests and packaging](https://github.com/thamin-i/grelot/wiki/Testing-and-packaging) · [Open issues](https://github.com/thamin-i/grelot/issues)
+- **Community** · [Ask a question](https://github.com/thamin-i/grelot/discussions/categories/q-a) · [Share your setup](https://github.com/thamin-i/grelot/discussions/categories/show-and-tell) · [Roadmap](https://github.com/thamin-i/grelot/wiki/Roadmap)
 
 ## Which instructions match my version?
 

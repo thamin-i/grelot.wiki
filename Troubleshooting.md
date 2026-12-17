@@ -48,8 +48,8 @@ If Grelot exits with `name_conflict` or `names_unavailable`, look for duplicate 
 
 ## Ask for help
 
-[Ask for help](https://github.com/thamin-i/grelot/issues/new?template=04-support.yml) if you are unsure how to set something up. Include what you want to do and what you have tried.
+[Search or ask in Q&A](https://github.com/thamin-i/grelot/discussions/categories/q-a) for help with installation, configuration or everyday use. Include what you want to do and what you have tried. If you prefer a guided form, [open a support issue](https://github.com/thamin-i/grelot/issues/new?template=04-support.yml).
 
 If you can reproduce unexpected behavior, [report a bug](https://github.com/thamin-i/grelot/issues/new?template=01-bug-report.yml). Include your distribution, installation method, version and a small example with invented messages. For display issues, mention your monitors, focus and fullscreen state.
 
-Issues are public. Remove private message text, account names, personal paths, lock tokens and sensitive screen contents. Share only the settings needed to reproduce the problem. [Report suspected vulnerabilities privately](https://github.com/thamin-i/grelot/blob/main/.github/SUPPORT.md#security).
+Discussions and issues are public. Remove private message text, account names, personal paths, lock tokens and sensitive screen contents. Share only the settings needed to reproduce the problem. [Report suspected vulnerabilities privately](https://github.com/thamin-i/grelot/blob/main/.github/SUPPORT.md#security).

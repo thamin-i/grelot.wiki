@@ -1,6 +1,10 @@
 A good first change starts with one observable behavior. Describe what you saw, what you expected and how someone else can reproduce it. [Search existing issues](https://github.com/thamin-i/grelot/issues) before opening a new one.
 
+Check the [roadmap](https://github.com/thamin-i/grelot/wiki/Roadmap) before proposing a change. Bring open questions about behavior to [Ideas](https://github.com/thamin-i/grelot/discussions/categories/ideas) and link the discussion when you [file a feature request](https://github.com/thamin-i/grelot/issues/new?template=02-feature-request.yml). For installation and usage questions, [ask in Q&A](https://github.com/thamin-i/grelot/discussions/categories/q-a). [Report suspected vulnerabilities privately](https://github.com/thamin-i/grelot/blob/main/SECURITY.md).
+
 ## Pick a starting point
+
+Browse [good first issues](https://github.com/thamin-i/grelot/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and [help wanted](https://github.com/thamin-i/grelot/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22). If neither list has a good fit, try one of these small changes.
 
 | If you enjoy… | Try this | Where to start |
 | --- | --- | --- |
