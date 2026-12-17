@@ -48,6 +48,8 @@ If Grelot exits with `name_conflict` or `names_unavailable`, look for duplicate 
 
 ## Ask for help
 
-[Open an issue](https://github.com/thamin-i/grelot/issues/new) with the distribution, architecture, i3 version, install method, Grelot version and a small reproduction using invented messages. Include expected and actual behavior, the exit code and relevant diagnostics. Mention the number of displays and fullscreen state for routing issues.
+[Ask for help](https://github.com/thamin-i/grelot/issues/new?template=04-support.yml) if you are unsure how to set something up. Include what you want to do and what you have tried.
 
-Remove private message text, account names, local paths, lock tokens and sensitive screen contents. A minimal configuration that still reproduces the problem is usually more useful than a complete desktop configuration.
+If you can reproduce unexpected behavior, [report a bug](https://github.com/thamin-i/grelot/issues/new?template=01-bug-report.yml). Include your distribution, installation method, version and a small example with invented messages. For display issues, mention your monitors, focus and fullscreen state.
+
+Issues are public. Remove private message text, account names, personal paths, lock tokens and sensitive screen contents. Share only the settings needed to reproduce the problem. [Report suspected vulnerabilities privately](https://github.com/thamin-i/grelot/blob/main/.github/SUPPORT.md#security).

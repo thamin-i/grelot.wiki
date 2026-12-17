@@ -42,7 +42,7 @@ A useful description includes the behavior before and after, reproduction steps,
 
 ## Correct the wiki
 
-The wiki has a separate Git history. For a correction, [open an issue](https://github.com/thamin-i/grelot/issues/new) with the page URL, affected build and proposed wording. Maintainers with wiki access can clone it separately.
+The wiki has a separate Git history. For a correction, [use the documentation form](https://github.com/thamin-i/grelot/issues/new?template=03-documentation.yml) with the page URL, affected build and proposed wording. Maintainers with wiki access can clone it separately.
 
 ```sh
 git clone https://github.com/thamin-i/grelot.wiki.git
