@@ -27,6 +27,6 @@ Grelot puts notifications on your **i3 desktop running X11**. Reply to a message
 
 ## Which instructions match my version?
 
-The guides use [1.0.0-rc.5](https://github.com/thamin-i/grelot/releases/tag/v1.0.0-rc.5), a **pre-release**. Both package pairs support a different sound file for each urgency. [Try the three Nightfall chimes](https://github.com/thamin-i/grelot/wiki/Nightfall-and-sound) or keep the default behavior and let applications choose their sounds.
+The guides use [1.0.0-rc.6](https://github.com/thamin-i/grelot/releases/tag/v1.0.0-rc.6), a **pre-release**. RC6 updates the X11 and SVG libraries. Your RC5 settings still work. [Try the three Nightfall chimes](https://github.com/thamin-i/grelot/wiki/Nightfall-and-sound) or keep the default behavior and let applications choose their sounds.
 
-**Already on RC4?** [Upgrade both packages and restart Grelot](https://github.com/thamin-i/grelot/wiki/Updates-and-removal#upgrade) before enabling the new settings.
+**Already on RC4?** [Upgrade both packages and restart Grelot](https://github.com/thamin-i/grelot/wiki/Updates-and-removal#upgrade) before enabling per-urgency sound files.

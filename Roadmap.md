@@ -2,11 +2,13 @@ Grelot is a notification daemon for **i3 on X11**. This page separates what you 
 
 ## Available today
 
-[1.0.0-rc.5](https://github.com/thamin-i/grelot/releases/tag/v1.0.0-rc.5) is a **pre-release**. Choose the matching `grelot` and `grelotctl` packages for [Debian 13](https://github.com/thamin-i/grelot/wiki/Install-the-packages#debian-13) or [Ubuntu 26.04 LTS](https://github.com/thamin-i/grelot/wiki/Install-the-packages#ubuntu-2604-lts) on amd64, then [start Grelot in i3](https://github.com/thamin-i/grelot/wiki/Start-Grelot-in-i3).
+[1.0.0-rc.6](https://github.com/thamin-i/grelot/releases/tag/v1.0.0-rc.6) is a **pre-release**. Choose the matching `grelot` and `grelotctl` packages for [Debian 13](https://github.com/thamin-i/grelot/wiki/Install-the-packages#debian-13) or [Ubuntu 26.04 LTS](https://github.com/thamin-i/grelot/wiki/Install-the-packages#ubuntu-2604-lts) on amd64, then [start Grelot in i3](https://github.com/thamin-i/grelot/wiki/Start-Grelot-in-i3).
 
 - Use [keyboard actions](https://github.com/thamin-i/grelot/wiki/Everyday-use) and revisit outstanding notifications in [Pending](https://github.com/thamin-i/grelot/wiki/Pending-and-privacy).
 - Give low, normal and critical alerts different [sounds and colors](https://github.com/thamin-i/grelot/wiki/Nightfall-and-sound).
 - Send and update notifications from the [command line](https://github.com/thamin-i/grelot/wiki/Command-line) or [D-Bus](https://github.com/thamin-i/grelot/wiki/D-Bus-integration).
+
+RC6 updates the X11 client libraries to x11rb 0.14.0 and the SVG renderer to resvg 0.50.0. RC5 configurations remain compatible.
 
 ## Now · Qualify 1.0.0
 

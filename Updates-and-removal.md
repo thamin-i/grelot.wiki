@@ -3,7 +3,7 @@
 ## Upgrade
 
 1. Check the [release notes](https://github.com/thamin-i/grelot/releases) for your version. Download both files for your system and verify them against that release’s checksum manifest.
-2. Install both verified packages in one APT operation. See the [RC5 example](https://github.com/thamin-i/grelot/wiki/Install-the-packages) for the pattern.
+2. Install both verified packages in one APT operation. See the [RC6 example](https://github.com/thamin-i/grelot/wiki/Install-the-packages) for the pattern.
 3. If you have a configuration file, run `grelotctl config validate` with the new CLI.
 4. Save your work and log out of i3, then log back in. With activation, send a notification to start the new daemon. Replacing the binary on disk leaves the running process on the previous build until it restarts.
 
@@ -15,7 +15,9 @@ grelotctl status
 grelotctl send "Upgrade check" "The new build is running."
 ```
 
-**Moving from RC4 to RC5?** Your current settings still work. Sender mode remains the default. After restarting, [try the Nightfall chimes or choose your own files](https://github.com/thamin-i/grelot/wiki/Nightfall-and-sound#use-your-own-clips). Keep a copy of the RC4 configuration for rollback.
+**Moving from RC5 to RC6?** Install both packages and restart the daemon. You can keep your configuration, saved notifications and keyboard shortcuts.
+
+**Moving from RC4 to RC6?** Your current settings still work. Sender mode remains the default. After restarting, [try the Nightfall chimes or choose your own files](https://github.com/thamin-i/grelot/wiki/Nightfall-and-sound#use-your-own-clips). Keep a copy of the RC4 configuration for rollback.
 
 For a source build with the same package version as an installed release, review the [reinstall instructions](https://github.com/thamin-i/grelot/wiki/Build-from-source). Record the commit you built.
 
